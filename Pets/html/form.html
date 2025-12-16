@@ -5,107 +5,83 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
     <title>Barkstalot</title>
 </head>
 
 <body>
     <!-- start header -->
-    <header>
-        <h1>Find Your <br> New Bestie</h1>
-        <p>
-            The most amazing list of adoptable pets at your<br>
-            fingertips. Updated fresh daily.
-        </p>
+    <header class="container header">
+        <section class="section-1">
+            <div class="headings-container">
+                <h1 class="heading-title">Find Your New Bestie</h1>
 
-        <button type="button">View Pets</button>
-        <button type="button">Manage Pets</button>
+                <p class="heading-text">
+                    The most amazing list of adoptable pets at your fingertips.
+                    Updated fresh daily.
+                </p>
+
+                <div class="buttons">
+                    <button class="btn1">View Pets</button>
+                    <button class="btn2">Manage Pets</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-2">
+            <div class="card">
+                <i class="fa-regular fa-sun card-icon"></i>
+                <h3 class="card-title">Sunny Play</h3>
+                <p class="card-text">
+                    Our center is located in beautiful Miami,
+                    and it’s currently 84°F at our pet playground.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-regular fa-face-kiss-wink-heart card-icon"></i>
+                <h3 class="card-title">Dedicated Staff</h3>
+                <p class="card-text">
+                    Our center has over 70 volunteers who play with the pets four times daily.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-trophy card-icon"></i>
+                <h3 class="card-title">Voted #1</h3>
+                <p class="card-text">
+                    For the last five years we’ve consistently been voted
+                    the #1 pet adoption center in the state.
+                </p>
+            </div>
+
+            <div class="card">
+                <i class="fa-regular fa-moon card-icon"></i>
+                <h3 class="card-title">Nightly Yoga</h3>
+                <p class="card-text">
+                    Every night our staff leads a yoga session and the animals are free to roam.
+                </p>
+            </div>
+        </section>
     </header>
+
     <!-- end header -->
     <!-- start main  -->
-    <main>
-
-        <!-- SECTION ONE -->
-        <section>
-            <ul>
-
-                <li>
-                    <article>
-                        <i class="fa-regular fa-sun"></i>
-                        <strong>Sunny Play</strong>
-                        <p>
-                            Our center is located in<br> beautiful Miami,
-                            and it's <br>currently 84°F at our pet<br>
-                            playground.
-                        </p>
-                    </article>
-                </li>
-
-                <li>
-                    <article>
-                        <i class="fa-solid fa-face-kiss-wink-heart"></i>
-                        <strong>Dedicated Staff</strong>
-                        <p>
-                            Our center has over 70<br>
-                            volunteers who play with the<br>
-                            pets four times daily.
-                        </p>
-                    </article>
-                </li>
-
-                <li>
-                    <article>
-                        <i class="fa-solid fa-trophy"></i>
-                        <strong>Voted #1</strong>
-                        <p>
-                            For the last five years we've<br>
-                            consistently been voted the<br>
-                            #1 pet adoption center in the<br> state.
-                        </p>
-                    </article>
-                </li>
-
-                <li>
-                    <article>
-                        <i class="fa-solid fa-moon"></i>
-                        <strong>Nightly Yoga</strong>
-                        <p>
-                            Every night our staff leads a<br>
-                            yoga session and the animals<br>
-                            are free to roam around and<br> relax.
-                        </p>
-                    </article>
-                </li>
-
-            </ul>
-        </section>
-        <!-- end SECTION One -->
-
+    <main class="container">
         <!-- SECTION TWO -->
         <section>
             <h1>Meet Our Friends</h1>
+            <div class="form-card">
+                <img src="../imgs/Barkstalot_Form.jpg" alt="Barkstalot" width="525" height="196">
+                <form class="form-content">
+                    <input id="form-input1" type="text" placeholder="Name">
+                    <input id="form-input1" placeholder="Email Address">
+                    <input id="form-input1" placeholder="What is the word for a baby dog?">
+                    <input id="form-input2" placeholder="Comment (optional)" ></input>
+                    <input class="form-btn1" type="submit" value="Submit">
+                </form>
+            </div>
 
-            <nav>
-
-                <article>
-                    <img src="../imgs/Barkstalot_Form.jpg" alt="Barkstalot" width="525" height="196">
-                    <p>
-                        Thank you for your interest in
-                    </p>
-                    <h3>Barkstalot </h3>
-
-                    <form>
-                        <input type="text" placeholder="Name"><br><br>
-                        <input type="email" placeholder="Email Address"><br><br>
-                        <input type="text" placeholder="What is the word for a baby dog?"><br><br>
-                        <textarea placeholder="Comment (optional)" rows="4"></textarea><br><br>
-                        <input type="submit" value="Submit">
-                    </form>
-                </article>
-
-
-
-
-            </nav>
         </section>
         <!-- end SECTION Two -->
 
