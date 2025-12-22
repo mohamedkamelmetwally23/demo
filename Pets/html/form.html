@@ -2,93 +2,113 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barkstalot - Bootstrap Version</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css">
-    <title>Barkstalot</title>
 </head>
 
 <body>
-    <!-- start header -->
-    <header class="container header">
-        <section class="section-1">
-            <div class="headings-container">
-                <h1 class="heading-title">Find Your New Bestie</h1>
 
-                <p class="heading-text">
-                    The most amazing list of adoptable pets at your fingertips.
-                    Updated fresh daily.
-                </p>
-
-                <div class="buttons">
-                    <button class="btn1">View Pets</button>
-                    <button class="btn2">Manage Pets</button>
+    <header class="hero-section text-white">
+        <div class="container py-5">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold mb-4">Find Your New Bestie</h1>
+                    <p class="fs-5 opacity-75 mb-4">
+                        The most amazing list of adoptable pets at your fingertips. Updated fresh daily.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">View Pets</button>
+                        <button class="btn btn-outline-light rounded-pill px-4 py-2 fw-semibold">Manage Pets</button>
+                    </div>
                 </div>
             </div>
-        </section>
 
-        <section class="section-2">
-            <div class="card">
-                <i class="fa-regular fa-sun card-icon"></i>
-                <h3 class="card-title">Sunny Play</h3>
-                <p class="card-text">
-                    Our center is located in beautiful Miami,
-                    and it’s currently 84°F at our pet playground.
-                </p>
+            <div class="row g-4 pb-5">
+                <div class="col-md-3">
+                    <div class="feature-card h-100 p-4 rounded border border-secondary border-opacity-25 shadow-sm">
+                        <i class="fa-regular fa-sun fs-3 mb-3"></i>
+                        <h3 class="h5 fw-bold">Sunny Play</h3>
+                        <p class="small opacity-75">Our center is located in beautiful Miami, and it’s currently 84°F at
+                            our pet playground.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card h-100 p-4 rounded border border-secondary border-opacity-25 shadow-sm">
+                        <i class="fa-regular fa-face-kiss-wink-heart fs-3 mb-3"></i>
+                        <h3 class="h5 fw-bold">Dedicated Staff</h3>
+                        <p class="small opacity-75">Our center has over 70 volunteers who play with the pets four times
+                            daily.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card h-100 p-4 rounded border border-secondary border-opacity-25 shadow-sm">
+                        <i class="fa-solid fa-trophy fs-3 mb-3"></i>
+                        <h3 class="h5 fw-bold">Voted #1</h3>
+                        <p class="small opacity-75">For the last five years we’ve consistently been voted the #1 pet
+                            adoption center in the state.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card h-100 p-4 rounded border border-secondary border-opacity-25 shadow-sm">
+                        <i class="fa-regular fa-moon fs-3 mb-3"></i>
+                        <h3 class="h5 fw-bold">Nightly Yoga</h3>
+                        <p class="small opacity-75">Every night our staff leads a yoga session and the animals are free
+                            to roam.</p>
+                    </div>
+                </div>
             </div>
-
-            <div class="card">
-                <i class="fa-regular fa-face-kiss-wink-heart card-icon"></i>
-                <h3 class="card-title">Dedicated Staff</h3>
-                <p class="card-text">
-                    Our center has over 70 volunteers who play with the pets four times daily.
-                </p>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-trophy card-icon"></i>
-                <h3 class="card-title">Voted #1</h3>
-                <p class="card-text">
-                    For the last five years we’ve consistently been voted
-                    the #1 pet adoption center in the state.
-                </p>
-            </div>
-
-            <div class="card">
-                <i class="fa-regular fa-moon card-icon"></i>
-                <h3 class="card-title">Nightly Yoga</h3>
-                <p class="card-text">
-                    Every night our staff leads a yoga session and the animals are free to roam.
-                </p>
-            </div>
-        </section>
+        </div>
     </header>
 
-    <!-- end header -->
-    <!-- start main  -->
-    <main class="container">
-        <!-- SECTION TWO -->
-        <section>
-            <h1>Meet Our Friends</h1>
-            <div class="form-card">
-                <img src="../imgs/Barkstalot_Form.jpg" alt="Barkstalot" width="525" height="196">
-                <form class="form-content">
-                    <input id="form-input1" type="text" placeholder="Name">
-                    <input id="form-input1" placeholder="Email Address">
-                    <input id="form-input1" placeholder="What is the word for a baby dog?">
-                    <input id="form-input2" placeholder="Comment (optional)" ></input>
-                    <input class="form-btn1" type="submit" value="Submit">
-                </form>
+    <main class="container py-5 mt-5">
+        <h2 class="display-5 fw-bold mb-5">Meet Our Friends</h2>
+
+        <div class="adoption-modal-container bg-white shadow-lg overflow-hidden border rounded-4">
+            <div class="row g-0">
+                <div class="col-md-5">
+                    <div class="position-relative h-100">
+                        <img src="../imgs/Barkstalot_Form.jpg" class="img-fluid h-100 object-fit-cover"
+                            alt="Barkstalot">
+                        <div class="position-absolute bottom-0 start-0 p-4 text-dark bg-white bg-opacity-75 w-100">
+                            <p class="mb-0 small">Thank you for your interest in</p>
+                            <h2 class="fw-bold mb-0">Barksalot.</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-7 p-5">
+                    <div class="d-flex justify-content-end mb-3">
+                        <button class="btn-close"></button>
+                    </div>
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control py-2 shadow-none" placeholder="Name">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control py-2 shadow-none" placeholder="Email Address">
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control py-2 shadow-none"
+                                placeholder="What is the word for a baby dog?">
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control shadow-none" rows="4"
+                                placeholder="Comment (optional)"></textarea>
+                        </div>
+                        <div class="text-end">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 fs-6">Submit</button>
+                        </div>
+                    </form>
+                </div>
             </div>
-
-        </section>
-        <!-- end SECTION Two -->
-
+        </div>
     </main>
-    <!-- start main  -->
 
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

@@ -4,170 +4,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-
+    <title>Pet Adoption Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    ,
     <link rel="stylesheet" href="../css/style.css">
-    <title>Pets</title>
+
+
 </head>
 
 <body>
 
-    <header class="container header">
-        <section class="section-1">
-            <div class="headings-container">
-                <h1 class="heading-title">Find Your New Bestie</h1>
-
-                <p class="heading-text">
-                    The most amazing list of adoptable pets at your fingertips.
-                    Updated fresh daily.
-                </p>
-
-                <div class="buttons">
-                    <button class="btn1">View Pets</button>
-                    <button class="btn2">Manage Pets</button>
+    <header class="hero-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8">
+                    <h1 class="hero-title">Find Your<br>New Bestie</h1>
+                    <p class="hero-text">The most amazing list of adoptable pets at your fingertips. Updated fresh
+                        daily.</p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-primary btn-primary-custom">View Pets</button>
+                        <button class="btn btn-outline-custom">Manage Pets</button>
+                    </div>
                 </div>
             </div>
-        </section>
 
-        <section class="section-2">
-            <div class="card">
-                <i class="fa-regular fa-sun card-icon"></i>
-                <h3 class="card-title">Sunny Play</h3>
-                <p class="card-text">
-                    Our center is located in beautiful Miami,
-                    and it’s currently 84°F at our pet playground.
-                </p>
+            <div class="row g-4 mt-5">
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <i class="fa-regular fa-sun feature-icon"></i>
+                        <h3 class="h5 fw-bold">Sunny Play</h3>
+                        <p class="small mb-0">Our center is located in beautiful Miami, and it’s currently 84°F at our
+                            pet playground.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <i class="fa-regular fa-face-kiss-wink-heart feature-icon"></i>
+                        <h3 class="h5 fw-bold">Dedicated Staff</h3>
+                        <p class="small mb-0">Our center has over 70 volunteers who play with the pets four times daily.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-trophy feature-icon"></i>
+                        <h3 class="h5 fw-bold">Voted #1</h3>
+                        <p class="small mb-0">For the last five years we’ve consistently been voted the #1 pet adoption
+                            center in the state.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card">
+                        <i class="fa-regular fa-moon feature-icon"></i>
+                        <h3 class="h5 fw-bold">Nightly Yoga</h3>
+                        <p class="small mb-0">Every night our staff leads a yoga session and the animals are free to
+                            roam around.</p>
+                    </div>
+                </div>
             </div>
-
-            <div class="card">
-                <i class="fa-regular fa-face-kiss-wink-heart card-icon"></i>
-                <h3 class="card-title">Dedicated Staff</h3>
-                <p class="card-text">
-                    Our center has over 70 volunteers who play with the pets four times daily.
-                </p>
-            </div>
-
-            <div class="card">
-                <i class="fa-solid fa-trophy card-icon"></i>
-                <h3 class="card-title">Voted #1</h3>
-                <p class="card-text">
-                    For the last five years we’ve consistently been voted
-                    the #1 pet adoption center in the state.
-                </p>
-            </div>
-
-            <div class="card">
-                <i class="fa-regular fa-moon card-icon"></i>
-                <h3 class="card-title">Nightly Yoga</h3>
-                <p class="card-text">
-                    Every night our staff leads a yoga session and the animals are free to roam.
-                </p>
-            </div>
-        </section>
+        </div>
     </header>
 
-    <main class="container">
+    <main class="container py-5">
+        <div class="mb-5">
+            <h2 class="display-4 fw-bold">Meet Our Friends</h2>
+            <div class="d-flex gap-4 align-items-center mt-3 fs-5">
+                <span class="text-secondary fs-6">Show me:</span>
+                <a href="#" class="nav-link-custom active">All Pets</a>
+                <a href="#" class="nav-link-custom">Only Dogs</a>
+                <a href="#" class="nav-link-custom">Only Cats</a>
+            </div>
+        </div>
 
-        <section class="pets-header">
-            <h2>Meet Our Friends</h2>
-
-            <nav class="pets-nav">
-                <span>Show me:</span>
-                <a class="active">All Pets</a>
-                <a>Only Dogs</a>
-                <a>Only Cats</a>
-            </nav>
-        </section>
-
-        <section class="pets-card-container">
-
-            <div class="pets-card">
-                <img src="../imgs/Barkstalot.jpg" alt="Barksalot">
-
-                <div class="pets-card-content">
-                    <div class="pets-card-header">
-                        <h3>Barksalot</h3>
-                        <a href="./form.html">
-                            <i class="fa-solid fa-box"></i>
-                        </a>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="pet-card">
+                    <div class="d-flex gap-3">
+                        <img src="../imgs/Barkstalot.jpg" class="pet-image" alt="Barksalot">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between">
+                                <h3 class="h4 fw-bold">Barksalot</h3>
+                                <a href="./form.html"><i
+                                        class="fa-solid fa-envelope-open-text text-primary fs-5"></i></a>
+                            </div>
+                            <p class="text-secondary small my-2">Barksalot is a sweet and lovable 3 year old ball of
+                                fluff. He loves carrots, celery, and playing fetch.</p>
+                            <span class="text-muted small">2 years old</span>
+                        </div>
                     </div>
-
-                    <p class="pets-card-text">
-                        Barksalot is a sweet and lovable 3 year old ball of fluff.
-                        He loves carrots, celery, and playing fetch.
-                    </p>
-
-                    <span class="pets-card-age">2 years old</span>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="pet-card">
+                    <div class="d-flex gap-3">
+                        <img src="../imgs/Meowsalot.jpg" class="pet-image" alt="Barksalot">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between">
+                                <h3 class="h4 fw-bold">Meowsalot</h3>
+                                <a href="#"><i class="fa-solid fa-envelope-open-text text-primary fs-5"></i></a>
+                            </div>
+                            <p class="text-secondary small my-2">Barksalot is a sweet and lovable 3 year old ball of
+                                fluff. He loves carrots, celery, and playing fetch.</p>
+                            <span class="text-muted small">1 years old</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="pet-card">
+                    <div class="d-flex gap-3">
+                        <img src="../imgs/woof.jpg" class="pet-image" alt="Barksalot">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between">
+                                <h3 class="h4 fw-bold">woof</h3>
+                                <a href="#"><i class="fa-solid fa-envelope-open-text text-primary fs-5"></i></a>
+                            </div>
+                            <p class="text-secondary small my-2">Woof is a very talkative and sweet pup. She loves
+                                beets, plums, cuddles and jumping over low fences.</p>
+                            <span class="text-muted small">Less than a year old</span>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <div class="pets-card">
-                <img src="../imgs/Meowsalot.jpg" alt="Meowsalot">
-
-                <div class="pets-card-content">
-                    <div class="pets-card-header">
-                        <h3>Barksalot</h3>
-                        <a href="./form.html">
-                            <i class="fa-solid fa-box"></i>
-                        </a>
+            <div class="col-md-6">
+                <div class="pet-card">
+                    <div class="d-flex gap-3">
+                        <img src="../imgs/Purrsloud.jpg" class="pet-image" alt="Meowsalot">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between">
+                                <h3 class="h4 fw-bold">Meowsalot</h3>
+                                <a href="#"><i class="fa-solid fa-envelope-open-text text-primary fs-5"></i></a>
+                            </div>
+                            <p class="text-secondary small my-2">Purrsloud has the loudest and most relaxing purr that’s
+                                come through our center. Come hear it yourself.
+                                 </p>
+                            <span class="text-muted small">1 year old</span>
+                        </div>
                     </div>
-
-                    <p class="pets-card-text">
-                        Meowsalot is the most talkative cat we’ve ever come across. Constant meowing, chirping and
-                        purring!
-                    </p>
-
-                    <span class="pets-card-age">1 years old</span>
                 </div>
             </div>
-
-            <div class="pets-card">
-                <img src="../imgs/woof.jpg" alt="woof">
-
-                <div class="pets-card-content">
-                    <div class="pets-card-header">
-                        <h3>Barksalot</h3>
-                        <a href="./form.html">
-                            <i class="fa-solid fa-box"></i>
-                        </a>
-                    </div>
-
-                    <p class="pets-card-text">
-                        Woof is a very talkative and sweet pup. She loves beets, plums, cuddles and jumping over low
-                        fences.
-                    </p>
-
-                    <span class="pets-card-age">Less than a year old</span>
-                </div>
-            </div>
-
-            <div class="pets-card">
-                <img src="../imgs/Purrsloud.jpg" alt="Purrsloud">
-
-                <div class="pets-card-content">
-                    <div class="pets-card-header">
-                        <h3>Barksalot</h3>
-                        <a href="./form.html">
-                            <i class="fa-solid fa-box"></i>
-                        </a>
-                    </div>
-
-                    <p class="pets-card-text">
-                        Purrsloud has the loudest and most relaxing purr that’s come through our center. Come hear it
-                        yourself.
-
-                    </p>
-
-                    <span class="pets-card-age">4 years old</span>
-                </div>
-            </div>
-
-        </section>
+        </div>
     </main>
-    <footer class="container">
-        <p class="footer-text">© 2023 Fake Adoption Center. All rights reserved.</p>
+
+    <footer class="container py-4 border-top text-center mt-5">
+        <p class="text-muted small">© 2023 Fake Adoption Center. All rights reserved.</p>
     </footer>
+
 </body>
 
 </html>
