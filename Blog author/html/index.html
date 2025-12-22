@@ -7,9 +7,9 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"
         integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q=="
         crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
-        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
     <link rel="stylesheet" href="../css/style.css">
     <title>Blog author</title>
 </head>
@@ -64,7 +64,7 @@
 
                         <li class="nav-item contact-wrapper">
                             <a class="nav-link contact-btn" href="#">
-                                CONTACT <span class="arrow">──→</span>
+                                CONTACT <span class="ms-4">→</span>
                             </a>
                         </li>
                     </ul>
@@ -93,7 +93,14 @@
                             e.g. CISSP, OSCP. <strong>He's constantly finding new challenges.</strong>
                         </p>
                     </div>
-                    <div class="col-lg-3 d-none d-lg-block decoration-circles"></div>
+                    <div class="arcs">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="orange-dot"></div>
+
                 </div>
             </div>
         </section>
@@ -119,8 +126,10 @@
                                     read</small>
                             </div>
                         </div>
-                        <div class="card-footer bg-white border-0 pb-4">
-                            <a href="#" class="read-more-link">READ THE FULL ARTICLE &nbsp;→</a>
+                        <div class="card-footer bg-white border-0 pb-4 d-flex justify-content-end">
+                            <a href="#" class="read-more-link">
+                                READ THE FULL ARTICLE <span class="orange-arrow">&nbsp;→</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -144,8 +153,10 @@
                                     read</small>
                             </div>
                         </div>
-                        <div class="card-footer bg-white border-0 pb-4">
-                            <a href="#" class="read-more-link">READ THE FULL ARTICLE &nbsp;→</a>
+                        <div class="card-footer bg-white border-0 pb-4 d-flex justify-content-end">
+                            <a href="#" class="read-more-link">
+                                READ THE FULL ARTICLE <span class="orange-arrow">&nbsp;→</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -169,8 +180,10 @@
                                     read</small>
                             </div>
                         </div>
-                        <div class="card-footer bg-white border-0 pb-4">
-                            <a href="#" class="read-more-link">READ THE FULL ARTICLE &nbsp;→</a>
+                        <div class="card-footer bg-white border-0 pb-4 d-flex justify-content-end">
+                            <a href="#" class="read-more-link">
+                                READ THE FULL ARTICLE <span class="orange-arrow">&nbsp;→</span>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -207,17 +220,39 @@
                 </div>
                 <div class="col-12">
                     <label class="form-label fw-bold small">Describe your idea*:</label>
-                    <textarea class="form-control rounded-4" rows="3"></textarea>
+                    <textarea class="form-control rounded-pill" rows="1"></textarea>
                 </div>
 
-                <div class="col-12 text-center mt-5">
-                    <button type="submit" class="btn-send-message">
-                        SEND MESSAGE <span class="ms-4">──→</span>
-                    </button>
-                    <p class="privacy-note mt-4 text-muted">
-                        I understand that my personal data given in the contact form... <a href="#"
-                            class="text-orange text-decoration-none">Privacy Policy</a>.
-                    </p>
+                <div class="col-12 d-flex align-items-center mt-3">
+                    <span class="fw-bold small me-4">Do you need NDA first?</span>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="nda" id="yes" value="yes">
+                        <label class="form-check-label small" for="yes">Yes</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="nda" id="no" value="no" checked>
+                        <label class="form-check-label small" for="no">No</label>
+                    </div>
+                </div>
+
+                <div class="col-12 mt-5">
+                    <div class="row align-items-center">
+                        <div class="col-md-7">
+                            <p class="privacy-note text-muted" style="font-size: 0.75rem; line-height: 1.6;">
+                                I understand that my personal data given in the contact form above will be processed for
+                                purposes of answering my inquiry and for any further correspondence regarding this
+                                inquiry.
+                                The controller of your personal data is Future Processing. For more information, see our
+                                <a href="#" class="text-orange fw-bold text-decoration-none"
+                                    style="color: #ff5e00;">Privacy Policy.</a>
+                            </p>
+                        </div>
+                        <div class="col-md-5 text-end">
+                            <button type="submit" class="btn-send-message w-100">
+                                SEND MESSAGE <span class="ms-4">─────→</span>
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </form>
         </section>
@@ -231,61 +266,150 @@
                             <li><a href="#">Homepage</a></li>
                             <li><a href="#">Software Services</a></li>
                             <li><a href="#">About us</a></li>
+                            <li><a href="#">How we deliver</a></li>
+                            <li><a href="#">Clients</a></li>
+                            <li><a href="#">Knowledge Hub</a></li>
+                            <li><a href="#">Business Blog</a></li>
                         </ul>
                     </div>
                     <div class="col-md-2 mb-4">
                         <h6 class="footer-title">OUR INITIATIVES</h6>
                         <ul class="list-unstyled footer-links">
                             <li><a href="#">Partner Channel</a></li>
+                            <li><a href="#">Startnearshoring</a></li>
+                            <li><a href="#">Healthcare Services</a></li>
                             <li><a href="#">Sens.AI</a></li>
+                            <li><a href="#">Cardio 4D</a></li>
+                            <li><a href="#">IT Insights</a></li>
                         </ul>
                     </div>
-                    <div class="col-md-6 ms-auto position-relative">
-                        <div class="contact-box shadow-lg p-5 mb-4">
-                            <small class="text-muted d-block mb-2">SEND AN EMAIL</small>
-                            <h4 class="text-white fw-bold">sales@future-processing.com</h4>
-                            <a href="#" class="text-orange small text-decoration-none">copy to clipboard</a>
-                            <h3 class="text-white mt-4 fw-bold">+44 845 805 74 <span
-                                    class="text-muted fs-6">...view</span></h3>
-                            <div class="orange-bar mt-4">USE CONTACT FORM <span class="ms-auto">──→</span></div>
+                    <div class="col-md-2 mb-4">
+                        <h6 class="footer-title">COMPANY</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Career</a></li>
+                            <li><a href="#">Contact with PR</a></li>
+                            <li><a href="#">Going green</a></li>
+                            <li><a href="#">Information for shareholders</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-5 ms-auto">
+                        <div class="contact-card shadow-lg">
+                            <div class="p-5 pb-4">
+                                <small class="text-muted d-block mb-2 fw-bold"
+                                    style="font-size: 0.65rem; letter-spacing: 1px;">SEND AN EMAIL</small>
+                                <h4 class="text-white fw-bold mb-1">sales@future-processing.com</h4>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold"
+                                    style="font-size: 0.7rem;">copy to clipboard</a>
+
+                                <h3 class="text-white mt-5 fw-bold mb-0">+44 845 805 74 <span
+                                        class="text-muted fs-6 fw-normal">...view</span></h3>
+                            </div>
+                            <div class="orange-action-bar">
+                                USE CONTACT FORM <span class="ms-auto">─────→</span>
+                            </div>
+                        </div>
+
+                        <div class="social-links mt-4 d-flex justify-content-end align-items-center">
+                            <span class="text-white small fw-bold me-3" style="font-size: 0.7rem;">FOLLOW US ON:</span>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-behance"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                 </div>
 
-                <div class="row mt-5 pb-5 border-top border-dark pt-5">
-                    <div class="col-md-3">
-                        <img src="../imgs/campny.png" class="img-fluid rounded mb-3" alt="HQ">
-                        <h6 class="text-white small fw-bold">Headquarters: Poland</h6>
-                        <p class="text-muted small">ul. Bojkowska 37a, 44-100 Gliwice</p>
-                        <a href="#" class="text-orange small text-decoration-none">Google maps ↘</a>
+                <hr class="border-secondary mt-5 mb-5 opacity-25">
+
+                <div class="row pb-5">
+                    <div class="col-md-3 border-end border-secondary border-opacity-25">
+                        <img src="../imgs/campny.png" class="img-fluid rounded mb-3 grayscale" style="max-width: 180px;"
+                            alt="HQ">
+                        <h6 class="text-white small fw-bold mt-3">Headquarters: Poland</h6>
+                        <p class="text-white small mb-1">ul. Bojkowska 37a,</p>
+                        <p class="text-white small">44-100 Gliwice</p>
+                        <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                class="ms-1">↘</span></a>
                     </div>
-                    <div class="col-md-9">
-                        <div class="row row-cols-md-3 g-4">
+
+                    <div class="col-md-9 ps-md-5">
+                        <div class="row row-cols-1 row-cols-md-3 g-4">
                             <div class="col">
                                 <h6 class="text-white small fw-bold">Poland</h6>
-                                <p class="text-muted small">ul. Łużycka 3c, 81-537 Gdynia</p>
-                                <a href="#" class="text-orange small text-decoration-none">Google maps ↘</a>
+                                <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                                <p class="text-white small">81-537 Gdynia</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
+                            </div>
+                            <div class="col">
+                                <h6 class="text-white small fw-bold">Poland</h6>
+                                <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                                <p class="text-white small">81-537 Gdynia</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
+                            </div>
+                            <div class="col">
+                                <h6 class="text-white small fw-bold">Poland</h6>
+                                <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                                <p class="text-white small">81-537 Gdynia</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
+                            </div>
+                            <div class="col">
+                                <h6 class="text-white small fw-bold">Poland</h6>
+                                <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                                <p class="text-white small">81-537 Gdynia</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
+                            </div>
+                            <div class="col">
+                                <h6 class="text-white small fw-bold">Poland</h6>
+                                <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                                <p class="text-white small">81-537 Gdynia</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
+                            </div>
+                            <div class="col">
+                                <h6 class="text-white small fw-bold">Poland</h6>
+                                <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                                <p class="text-white small">81-537 Gdynia</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
+                            </div>
+                            <div class="col">
+                                <h6 class="text-white small fw-bold">Poland</h6>
+                                <p class="text-white small mb-1">ul. Łużycka 3c,</p>
+                                <p class="text-white small">81-537 Gdynia</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
                             </div>
                             <div class="col">
                                 <h6 class="text-white small fw-bold">United Kingdom</h6>
-                                <p class="text-muted small">18 Soho Square London, W1D 3QL, GBR</p>
-                                <a href="#" class="text-orange small text-decoration-none">Google maps ↘</a>
+                                <p class="text-white small mb-1">18 Soho Square London,</p>
+                                <p class="text-white small">W1D 3QL, GBR</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
                             </div>
                             <div class="col">
                                 <h6 class="text-white small fw-bold">Germany</h6>
-                                <p class="text-muted small">Erkrather Straße 401, D-40231 Düsseldorf</p>
-                                <a href="#" class="text-orange small text-decoration-none">Google maps ↘</a>
+                                <p class="text-white small mb-1">Erkrather Straße 401,</p>
+                                <p class="text-white small">D-40231 Düsseldorf</p>
+                                <a href="#" class="text-orange small text-decoration-none fw-bold">Google maps <span
+                                        class="ms-1">↘</span></a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div class="footer-bottom py-3 bg-white text-dark">
-                <div class="container d-flex justify-content-start gap-3 small">
-                    <span>© Future Processing. All rights reserved.</span>
-                    <a href="#" class="text-orange text-decoration-none">Cookies</a>
-                    <a href="#" class="text-orange text-decoration-none">Privacy policy</a>
+            <div class="bg-white py-3">
+                <div class="container d-flex justify-content-start gap-4" style="font-size: 0.75rem;">
+                    <span class="text-muted">© Future Processing. All rights reserved.</span>
+                    <a href="#" class="text-orange text-decoration-none fw-bold">Cookies</a>
+                    <a href="#" class="text-orange text-decoration-none fw-bold">Privacy policy</a>
                 </div>
             </div>
         </footer>
